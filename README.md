@@ -3,13 +3,13 @@ Checking for what drives employee performance, engagement and retention in order
 
 ### Table of Content
 - [Project Overview](#project-overview)  
-- [Tools and Technologies](#Tools-and-Technologies)
-- [Dataset Overview](Dataset-Overview)
-- [Data Cleaning and Peparation](Data-Cleaning-and-Peparation)
-- [Exploratory Data Analysis](Exploratory-Data-Analysis)
-- [Key Insights](Key-Insights)
-- [Recommendations](Recommendations)
-- [Future Work](Future-Work)
+- [Tools and Technologies](#tools-and-technologies)
+- [Dataset Overview](#dataset-overview)
+- [Data Cleaning and Preparation](#data-cleaning-and-preparation)
+- [Exploratory Data Analysis](#exploratory-data-analysis)
+- [Key Insights](#key-insights)
+- [Recommendations](#recommendations)
+- [Future Work](#future-work)
 
 ### Project Overview
 This project analyses employee data from RUSH to understand the factors influencing workforce performance, engagement, and retention. The goal is to identify patterns within the organisation’s workforce and highlight areas that may require attention to improve employee experience and overall productivity.
@@ -48,7 +48,7 @@ Sample Preview
 
 <img width="1780" height="704" alt="cleaned data" src="https://github.com/user-attachments/assets/056419ec-b82a-44cf-9f1c-d452bab06104" />
 
-### Data Cleaning and Peparation
+### Data Cleaning and Preparation
 The dataset was cleaned and prepared in Excel to ensure accuracy and consistency before analysis.
 
 Key steps taken:
